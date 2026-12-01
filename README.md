@@ -87,9 +87,4 @@ Aplicación web para jugar al Sudoku, hecha como examen final de **Laboratorio d
 
 `PHP` · `CodeIgniter 4` · `MySQL` · `Bootstrap 5` · `JavaScript`
 
-## 
-
-<p align="center">
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tomacods&layout=compact&theme=transparent&hide_border=true" alt="Lenguajes más usados" />
-</p>
 
